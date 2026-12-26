@@ -1,0 +1,27 @@
+# CyberLab — Bug Bounty Training Arena
+
+## Live Lab
+
+[🚀 Launch CyberLab](https://cyberlab-bug-bounty-arena.vp-bhartiya-1642.chatgpt.site)
+
+## About
+CyberLab is a browser-based ethical hacking and bug bounty training platform designed for cybersecurity students and aspiring security researchers.
+
+## Features
+- Interactive cybersecurity practice challenges
+- Controlled fictional lab environments
+- Browser-based learning
+- Student progress tracking on the local browser
+- Practical vulnerability analysis and remediation
+
+## Getting Started
+1. Open the live lab link.
+2. Select a training challenge.
+3. Follow the lab instructions.
+4. Document your findings and recommended remediation.
+
+## Ethical Use
+This project is intended for authorized cybersecurity education only. Never test external systems without explicit permission.
+
+## Maintainer
+**HackVerse143** — Cybersecurity Analyst | Ethical Hacking | Bug Bounty
